@@ -1,0 +1,7 @@
+import {
+  "local/reconcile_csv" @lib,
+}
+
+supported_targets = "js"
+
+pkgtype(kind: "executable")

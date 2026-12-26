@@ -1,0 +1,5 @@
+order_id,amount,note
+2026-001,0.30,split
+2026-002,10.25,actual is lower
+2026-003,0,no actual record
+2026-004,-2,refund

@@ -1,0 +1,7 @@
+status,order_id,expected_amount,actual_amount,difference,source,record,message
+matched,2026-001,0.30,0.30,0.00,,,
+mismatch,2026-002,10.25,10.00,-0.25,,,
+missing_actual,2026-003,0.00,,,,,
+matched,2026-004,-2.00,-2.00,0.00,,,
+missing_expected,2026-005,,5.00,,,,
+invalid,2026-006,,,,actual,7,invalid amount

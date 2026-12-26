@@ -1,0 +1,7 @@
+order_id,amount,note
+2026-001,0.10,first split
+2026-001,0.20,second split
+2026-002,10,partial
+2026-004,-2,refund
+2026-005,5,actual only
+2026-006,unclear,invalid amount
